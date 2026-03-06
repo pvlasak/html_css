@@ -1,0 +1,105 @@
+   body {
+        background-color: #a6cae9;
+        margin: 0px;
+    }
+    a {
+        color: blue;
+        font-size: 10px;
+    }
+
+    #logo {
+        width: 150px;
+    }
+    #article-cover {
+        width: 100%;
+    }
+    .article-info {
+        color: grey;
+    }
+    #main-section-container {
+        display: flex;
+        width: 80%;
+        margin: 15px auto;
+    }
+    #header-wrapper {
+        background-color:white; 
+    }
+
+    #header {
+        display: flex;
+        justify-content: space-between;
+        background-color: white;
+        height: 70px;
+        width: 80%;
+        margin: auto;
+        align-items: center;
+    }
+    #logo-search-container {
+        display: flex;
+    }
+    #header input {
+        width: 250px;
+        margin-left: 5px; 
+    }
+    #article-section {
+        width: 70%;
+        background-color: white;
+    }
+    #article-section div {
+        padding: 5px 15px;
+    }
+    #side-section {
+        width: 30%;
+        margin-left: 15px;
+    }
+     #side-section div {
+        background-color: white;
+        padding: 5px 15px 20px 20px;
+        margin-bottom: 15px;
+     }
+    #footer {
+        background-color: white;
+        height: 70px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    button {
+        font-size: 18px;
+        padding: 10px 20px;
+        color: blue;
+        border: 1px solid blue;
+        border-radius: 5px;
+        background-color: white;
+    }
+    #header-wrapper input {
+        font-size: 18px;
+        padding: 10px;
+        border-radius: 10px;
+        border: 1px solid lightgrey;
+        width: 300px;
+    }
+    button:hover {
+        cursor: pointer;
+    }
+    #post-form-container {
+        max-width: 300px;
+        padding: 10px;
+        margin: auto;
+        display: none;
+    }
+    #post-form-container input, textarea {
+        width: 100%;
+        margin: 5px 0px 20px 0px;
+        padding: 10px;
+
+    }
+    #hide-button {
+        color: darkred;
+        border: 1px solid darkred;
+    }
+    #save-button {
+        color: darkslategrey;
+        border: 1px solid darkslategrey;
+    }

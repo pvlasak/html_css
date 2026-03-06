@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html> 
+    <head>
+        <title>
+            My Website
+        </title>
+        <link rel="stylesheet" href="style.css" />
+        <meta name="keywords" content="devops, learn devops, engineering">
+        <meta name="description" content="tech articles about DevOps">
+        <script src="app.js"> </script>
+    </head>
+
+
+    <body>
+        <div id="header-wrapper">
+            <div id="header"> 
+                <div id="logo-search-container">
+                    <img id="logo" src="./logo.png"> 
+                    <input type="text" placeholder="Search ..."/>
+                </div>
+                <button onclick="handleCreatePost()"> Create Post </button>
+            </div>
+        </div>
+        <div id="post-form-container">
+            <form>
+                <label> <b> Title </b> </label>
+                <input type="text" placeholder="Enter title">
+                <label> <b>  Description </b> </label>
+                <input type="text" placeholder="Enter description">
+                <label> <b>  Post </b> </label>
+                <textarea placeholder="Your post ... "> </textarea>
+                <button id="hide-button" onclick="hidePostForm()"> Hide form </button>
+                <button id="save-button"> Save form </button>
+
+                <input type="email">
+                <input type="password">
+            </form>
+        </div>
+        <div id="main-section-container">
+            <div id="article-section">
+                <img id="article-cover" src="picture.png"/>
+                <div> 
+                    <h1>article title </h1>
+                    <h3> short information </h3>
+                    <p class="article-info"> <i> written by: </i> </p>
+                    <p class="article-info"> <i> date: </i> </p>
+                </div>
+
+                <div> 
+                    <p> paragraph1 </p>
+                    <p> paragraph2 </p>
+
+                    <h4> seciton header </h4>
+
+                    <p> paragraph </p>
+                    <ul>
+                        <li> item1 </li>
+                        <li> item2 </li>
+                        <li> item3 </li>
+                        <li> item4 </li>
+                    </ul>
+                </div>
+            </div>
+            <div id="side-section">
+                <div>
+                    <h1> side section </h1>
+                    <h2> another aritcle </h2>
+                    <h4> Another article for short info </h4>
+                    <a href="https://www.google.com"> Click to see article </a>
+                </div>
+            
+                <div>
+                        <h1> Another side section </h1>
+                        <h2> another aritcle </h2>
+                        <h4> Another article for short info </h4>
+                        <a href="https://www.google.com"> Click to see article </a>
+                </div>
+            </div>
+
+        </div>
+        <div id="footer">
+            This is a footer
+        </div>
+    </body>
+</html>
